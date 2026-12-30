@@ -1,0 +1,6 @@
+{
+  "name": "Sri Siddhi Netralaya",
+  "description": "Official website for Sri Siddhi Netralaya Eye Care Hospital in Nagar Untari, Garhwa, Jharkhand — affordable modern eye care. Developed by UB Digitech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
